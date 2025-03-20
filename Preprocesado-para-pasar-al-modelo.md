@@ -6,7 +6,7 @@ Los diferentes tipos de preprocesado para los modelos a entrenar, que posiblemen
 
 **(2) Despegues, aterrizajes, cola**
 Predecir el tiempo de espera de un avión
-- usando aviones despegados
+- usando aviones despegados (30 minutos)
 - usando aviones en espera
 - usando aviones aterrizando
 - usando aviones en el aire
